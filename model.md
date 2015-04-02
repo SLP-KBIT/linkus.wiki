@@ -1,0 +1,16 @@
+## User
+
+| 属性名 | 型 | 制約 | 初期値 | 概要 |
+|---|---|---|---|---|
+| sid | string | not null | | |
+| name | string | not null | | |
+| email | string | not null | | |
+| laboratory | integer | | | |
+| position | integer | | | |
+| phone | string | not null | | |
+| address | string | | | |
+| birthday | datetime | | | |
+| is_active | boolean | not null | true | |
+
+## Group
+
