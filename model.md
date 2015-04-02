@@ -10,6 +10,7 @@
 | phone | string | not null | | |
 | address | string | | | |
 | birthday | datetime | | | |
+| is_admin | boolean | not null | false | |
 | is_active | boolean | not null | true | |
 
 ## Group
