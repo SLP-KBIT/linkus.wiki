@@ -14,3 +14,8 @@
 
 ## Group
 
+| 属性名 | 型 | 制約 | 初期値 | 概要 |
+|---|---|---|---|---|
+| name | string | not null | | |
+| position | integer | | | |
+| user_id | integer | not null | | |
