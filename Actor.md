@@ -1,0 +1,49 @@
+## Userのアクター
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th colspan="3">User</th>
+      <th colspan="3">App</th>
+    </tr>
+    <tr>
+      <th></th>
+      <th>登録</th>
+      <th>編集</th>
+      <th>削除</th>
+      <th>登録</th>
+      <th>編集</th>
+      <th>削除</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Admin</th>
+      <td>○</td>
+      <td>△(passのみ)</td>
+      <td>○</td>
+      <td>○</td>
+      <td>○</td>
+      <td>○</td>
+    </tr>
+    <tr>
+      <th>Developer</th>
+      <td>×</td>
+      <td>△(自分のみ)</td>
+      <td>×</td>
+      <td>○</td>
+      <td>○</td>
+      <td>○</td>
+    </tr>
+    <tr>
+      <th>Admin</th>
+      <td>×</td>
+      <td>△(自分のみ)</td>
+      <td>×</td>
+      <td>×</td>
+      <td>×</td>
+      <td>×</td>
+    </tr>
+  </tbody>
+</table>
