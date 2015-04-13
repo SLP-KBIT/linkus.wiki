@@ -37,7 +37,7 @@
       <td>○</td>
     </tr>
     <tr>
-      <th>Admin</th>
+      <th>General</th>
       <td>×</td>
       <td>△(自分のみ)</td>
       <td>×</td>
