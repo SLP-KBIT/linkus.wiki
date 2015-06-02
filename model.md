@@ -5,8 +5,8 @@
 | sid | string | not null | | |
 | name | string | not null | | |
 | email | string | not null | | |
-| laboratory | integer | | | |
-| position | integer | | | |
+| laboratory | integer | not null | | |
+| position | integer | not null | | |
 | phone | string | not null | | |
 | address | string | | | |
 | birthday | datetime | | | |
